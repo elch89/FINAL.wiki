@@ -15,3 +15,4 @@
 |17/12/18| Adjustments requested for proposal by adviser- Use case diagram|-|
 |18/12/18| Diagram fixes apply'd and Github edited |Done|
 |19/12/18| Send fixed proposal for review by adviser| Pending|
+|5/1/19| Created hosting account and database on hostinger.com|-|
