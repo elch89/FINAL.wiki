@@ -17,3 +17,9 @@
 |19/12/18| Send fixed proposal for review by adviser| Approved |
 |20/12/18| Send proposal to projects supervisor | Sent|
 |5/1/19| Created hosting account and database on hostinger.com|-|
+|15/1/19| Start writing front end- Android studio project | -|
+|20/1/19| Screenshots of prototype sent| - |
+|29/1/19| Update on prototype status| - |
+|4/2/19| Screen recorded prototype sent| - |
+|8/2/19| Project connected to a localhost database| Success |  
+|16/2/19| Project loaded to repository - Prototype almost finished(design required)| - |
