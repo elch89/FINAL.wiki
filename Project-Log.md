@@ -23,3 +23,5 @@
 |4/2/19| Screen recorded prototype sent| - |
 |8/2/19| Project connected to a localhost database| Success |  
 |16/2/19| Project loaded to repository - Prototype almost finished(design required)| - |
+|19/2/19| App structure updates - Prototype ready  AND Alpha report finished | To be evaluated |
+|20/2/19| Send recording and report for evaluation|-|
