@@ -26,4 +26,4 @@
 |19/2/19| App structure updates - Prototype ready  AND Alpha report finished | To be evaluated |
 |20/2/19| Send recording and report for evaluation| DONE |
 |21/2/19| Submit Alpha report| Done |
-|20/2/19| Work on single player mode| Ongoing |
+|20/3/19| Work on single player mode| Ongoing |
