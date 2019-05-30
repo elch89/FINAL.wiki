@@ -27,3 +27,24 @@
 |20/2/19| Send recording and report for evaluation| DONE |
 |21/2/19| Submit Alpha report| Done |
 |20/3/19| Work on single player mode| Ongoing |
+|22/3/19| Single player video| done|
+|23/3/19| Swipe between feed page and single player mode - change to fragments | onging|
+|24/3/19| swipe and fragments| ongoing|
+|25/3/19| swipe and frag| done|
+|2/4/19| fix exoplayer playback| requires research|
+|3/4/19|playback| fixed|
+|15/4/19|Menu setup- settings, invite, feedback, logout etc.| more work needed on menu elements|
+|16/4/19|Menu| done|
+|20/4/19| Feedback popup, edit profile(interact with backend), feedback|doing|
+|21/4/19| Feedback, edit and view profile, backend |-|
+|22/4/19| edit and view profile|done|
+|30/4/19| Connect backend to views|-|
+|12/5/19| Export backend files to actual server-@hostinger.com|-|
+|13/5/19| Work on paging implemenatation|-|
+|14/5/19| Paging|-|
+|23/5/19| Upload videos to server| delayed|
+|27/5/19| Upload videos to server- add feed|-|
+|28/5/19| Upload to server| done|
+|28/5/19| fetch videos from server| delayed|
+|29/5/19| Get videos from server| ongoing | 
+|30/5/19| Betta report| sent|
