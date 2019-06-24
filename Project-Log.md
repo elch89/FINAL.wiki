@@ -48,3 +48,22 @@
 |28/5/19| fetch videos from server| delayed|
 |29/5/19| Get videos from server| ongoing | 
 |30/5/19| Betta report| sent|
+|3/6/19| Myfix playlist|-|
+|4/6/19| Redo app arcitecture for server database only| For solving sync problems|
+|5/6/19| Change backend to fit new architecture|-|
+|6/6| Work on backend|-|
+|8/6| Compress uploading videos for faster response|-|
+|9/6| Compress and UI work|-|
+|10/6| Set up profile search page|-|
+|13/6| profile search networking|-|
+|15/6| Playlist utilization for network|-|
+|17/6| Fix Networking bugs||
+|20/6| Work on UI|-|
+|21/6| Upload video change into A service- for threading reasons|-|
+|22/6| Work on UI|-|
+|23/6| Bug fixes for layout|-|
+|24/6| Evaluate whats left to do and work on all requirements |Estimated to be done on the same day|
+|25/6| Cleanup, introduction video on app and send to users|-|
+|26/6| Build feedback form at google forms for user feedback|-|
+|26/6| Work on Final report|-|
+
