@@ -65,5 +65,15 @@
 |24/6| Evaluate whats left to do and work on all requirements |Estimated to be done on the same day|
 |25/6| Cleanup, introduction video on app and send to users|-|
 |26/6| Build feedback form at google forms for user feedback|-|
-|26/6| Work on Final report|-|
+|27/6| Work on Final report|-|
+|28/6| Work on Final report|-|
+|29/6| Work on Final report, work on bugs|-|
+|30/6| Work on Final report and submit|-|
+|1/7| Code efficiensy|-|
+|2/7| Code clean up |-|
+|3/7| validation |-|
+|4/7| validation and final presentation prepare |-|
+|5/7| Final app version update, final presentation |-|
+|6/7| final presentation prepare  |-|
+|7/7| final presentation |-|
 
